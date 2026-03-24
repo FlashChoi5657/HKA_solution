@@ -1,0 +1,5 @@
+YOLO11L/
+YOLO12*/
+YOLOv8*/
+pretrained_weights/
+YOLO11l_seg/*/weights/*.pt
